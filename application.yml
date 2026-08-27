@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: rikkei-mcp-client
+  main:
+    banner-mode: "off"
+
+mcp:
+  postgres:
+    connection-string: "postgresql://postgres:password@localhost:5432/rikkei_logistics_db"
+  filesystem:
+    directory: "C:/data/logistics/"
